@@ -1,0 +1,10 @@
+@media (max-width: 600px) {
+    .hero-section {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .art-card {
+        width: 100%;
+    }
+}

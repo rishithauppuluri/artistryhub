@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "title": "Dreamscape",
+        "artist": "Aarav Mehta",
+        "price": 4999,
+        "image": "/images/art1.jpg",
+        "rating": 4.8,
+        "description": "A surreal painting representing dreams and imagination."
+    },
+    {
+        "id": 2,
+        "title": "Nature's Whisper",
+        "artist": "Meera Kapoor",
+        "price": 3499,
+        "image": "/images/art2.jpg",
+        "rating": 4.6,
+        "description": "Captures the tranquility of nature through vibrant strokes."
+    },
+    {
+        "id": 3,
+        "title": "Urban Pulse",
+        "artist": "Rohit Sharma",
+        "price": 3999,
+        "image": "/images/art3.jpg",
+        "rating": 4.5,
+        "description": "Depicts the energy and motion of modern city life."
+    }
+]
